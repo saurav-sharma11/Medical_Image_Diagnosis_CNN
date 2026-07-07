@@ -1,0 +1,32 @@
+Model Name:
+Custom CNN
+
+Dataset:
+Chest X-ray Images (Kaggle)
+
+Image Size:
+224 x 224
+
+Batch Size:
+32
+
+Epochs:
+10
+
+Optimizer:
+Adam
+
+Learning Rate:
+0.001
+
+Training Accuracy:
+96.5%
+
+Validation Accuracy:
+93.8%
+
+Test Accuracy:
+92.7%
+
+Training Time:
+18 minutes
